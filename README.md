@@ -1,4 +1,4 @@
 #Projects
-Pendulum simulations
-Projectile motion
-Cantilever beam simulation
+1.Pendulum simulations
+2.Projectile motion
+3.Cantilever beam simulation
