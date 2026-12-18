@@ -1,1 +1,4 @@
-# phy-1
+#Projects
+Pendulum simulations
+Projectile motion
+Cantilever beam simulation
